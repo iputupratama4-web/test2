@@ -1,0 +1,1 @@
+Ganti nomor WhatsApp di index.html dan tambahkan foto sesuai kebutuhan.
